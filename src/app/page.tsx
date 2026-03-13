@@ -14,21 +14,10 @@ export default function Home() {
       <NavHeader />
       <main id="main">
         <HeroSection config={siteConfig} />
-        {siteConfig.services.length > 0 && (
-          <ServicesSection services={siteConfig.services} />
-        )}
-        {siteConfig.portfolio.length > 0 && (
-          <PortfolioSection
-            portfolio={siteConfig.portfolio}
-            columns={siteConfig.portfolioColumns as '2' | '3' | '4'}
-          />
-        )}
-        {siteConfig.testimonials.length > 0 && (
-          <TestimonialsSection testimonials={siteConfig.testimonials} />
-        )}
-        {siteConfig.process.length > 0 && (
-          <ProcessSection process={siteConfig.process} />
-        )}
+        <ServicesSection services={siteConfig.services} />
+        <PortfolioSection portfolio={siteConfig.portfolio} columns={siteConfig.portfolioColumns as '2' | '3' | '4'} />
+        <TestimonialsSection testimonials={siteConfig.testimonials} />
+        <ProcessSection process={siteConfig.process} />
         <ContactSection config={siteConfig} />
       </main>
       <Footer />
